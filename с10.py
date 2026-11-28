@@ -1,0 +1,5 @@
+print(bin(243)[2:])
+print(bin(224)[2:])
+print(68+203+255+254)
+print(bin(1514)[2:])
+print(int('1111101010',2))
