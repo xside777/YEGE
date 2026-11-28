@@ -1,0 +1,8 @@
+print(bin(160)[2:])
+print(bin(240)[2:])
+print(int('10101100',2))
+print(int('10101010',2))
+print(int('10101001',2))
+print(int('10100110',2))
+print(int('10100101',2))
+print(int('10100011',2))
